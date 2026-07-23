@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Contato | Conecta Negócio</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+
+<header>
+
+
+<div class="logo">
+
+
+<i class="fa-solid fa-network-wired"></i>
+
+
+<h2>
+Conecta Negócio
+</h2>
+
+
+</div>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+Início
+</a>
+
+
+<a href="planos.html">
+Planos
+</a>
+
+
+<a href="login.html" class="login">
+Entrar
+</a>
+
+
+
+</nav>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<section class="contato">
+
+
+<h2>
+
+Entre em contato
+
+</h2>
+
+
+
+<p>
+
+Envie sua mensagem. Nossa equipe responderá o mais breve possível.
+
+</p>
+
+
+
+
+
+
+
+<form id="formContato">
+
+
+
+<input
+
+type="text"
+
+id="nomeContato"
+
+placeholder="Seu nome"
+
+required>
+
+
+
+
+
+
+<input
+
+type="email"
+
+id="emailContato"
+
+placeholder="Seu e-mail"
+
+required>
+
+
+
+
+
+
+<input
+
+type="tel"
+
+id="telefoneContato"
+
+placeholder="Seu telefone">
+
+
+
+
+<textarea
+
+id="mensagemContato"
+
+placeholder="Digite sua mensagem"
+
+required>
+
+</textarea>
+
+
+
+
+
+<button type="submit">
+
+Enviar mensagem
+
+</button>
+
+
+
+
+</form>
+
+
+
+
+
+
+
+
+<div class="cards">
+
+
+
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-envelope"></i>
+
+
+<h3>
+E-mail
+</h3>
+
+
+<p>
+
+contato@conectanegocio.com
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<i class="fa-brands fa-whatsapp"></i>
+
+
+<h3>
+WhatsApp
+</h3>
+
+
+<p>
+
+Atendimento online
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-clock"></i>
+
+
+<h3>
+Atendimento
+</h3>
+
+
+<p>
+
+Segunda a sexta
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<h2>
+Conecta Negócio
+</h2>
+
+
+<p>
+© 2026 Todos os direitos reservados.
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script>
+
+
+
+const formulario =
+document.getElementById("formContato");
+
+
+
+
+formulario.addEventListener(
+"submit",
+(e)=>{
+
+
+e.preventDefault();
+
+
+
+
+
+const mensagem = {
+
+
+nome:
+document.getElementById("nomeContato").value,
+
+
+email:
+document.getElementById("emailContato").value,
+
+
+telefone:
+document.getElementById("telefoneContato").value,
+
+
+mensagem:
+document.getElementById("mensagemContato").value
+
+
+
+};
+
+
+
+
+
+
+// armazenamento temporário
+// futuramente substituir por API
+
+
+
+localStorage.setItem(
+
+"mensagemContato",
+
+JSON.stringify(mensagem)
+
+);
+
+
+
+
+
+
+alert(
+
+"Mensagem enviada com sucesso! Entraremos em contato."
+
+);
+
+
+
+formulario.reset();
+
+
+
+});
+
+
+
+</script>
+
+
+
+
+
+
+</body>
+
+</html>

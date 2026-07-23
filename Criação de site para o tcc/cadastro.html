@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cadastro | Conecta Negócio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+
+<div class="logo">
+
+<i class="fa-solid fa-network-wired"></i>
+
+<h2>
+Conecta Negócio
+</h2>
+
+</div>
+
+
+<a class="login" href="login.html">
+Entrar
+</a>
+
+
+</header>
+
+
+
+
+
+<section class="contato cadastro-area">
+
+
+<h1>
+Criar sua conta
+</h1>
+
+
+<p id="tituloPerfil">
+
+Escolha seu perfil na plataforma
+
+</p>
+
+
+
+
+<form id="formCadastro">
+
+
+
+<input 
+type="text"
+id="nome"
+placeholder="Nome completo"
+required>
+
+
+
+
+<input 
+type="email"
+id="email"
+placeholder="E-mail"
+required>
+
+
+
+
+
+<input 
+type="tel"
+id="telefone"
+placeholder="Telefone / WhatsApp"
+required>
+
+
+
+
+
+<input 
+type="password"
+id="senha"
+placeholder="Criar senha"
+required>
+
+
+
+
+
+<select id="perfil" required>
+
+
+<option value="">
+Selecione seu perfil
+</option>
+
+
+<option value="empreendedor">
+🏪 Empreendedor
+</option>
+
+
+<option value="entregador">
+🛵 Entregador
+</option>
+
+
+<option value="afiliado">
+🤝 Afiliado
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+<!-- CAMPOS EMPREENDEDOR -->
+
+
+<div id="campoEmpreendedor" class="campo-extra">
+
+
+<input
+type="text"
+placeholder="Nome do negócio">
+
+
+<input
+type="text"
+placeholder="Categoria do negócio">
+
+
+<input
+type="text"
+placeholder="Cidade">
+
+
+</div>
+
+
+
+
+
+
+<!-- CAMPOS ENTREGADOR -->
+
+
+<div id="campoEntregador" class="campo-extra">
+
+
+<select>
+
+
+<option>
+Tipo de veículo
+</option>
+
+
+<option>
+Moto
+</option>
+
+
+<option>
+Carro
+</option>
+
+
+<option>
+Bicicleta
+</option>
+
+
+</select>
+
+
+
+<input
+type="text"
+placeholder="Cidade onde trabalha">
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- CAMPOS AFILIADO -->
+
+
+<div id="campoAfiliado" class="campo-extra">
+
+
+<input
+type="text"
+placeholder="Rede social ou canal de divulgação">
+
+
+<input
+type="text"
+placeholder="Chave PIX">
+
+
+</div>
+
+
+
+
+
+
+
+<button type="submit">
+
+Criar Conta
+
+</button>
+
+
+
+</form>
+
+
+
+
+<p class="ja-conta">
+
+Já possui uma conta?
+
+<a href="login.html">
+Entrar agora
+</a>
+
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+<script src="cadastro.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Planos | Conecta Negócio</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+<header>
+
+
+<div class="logo">
+
+
+<i class="fa-solid fa-network-wired"></i>
+
+
+<h2>
+Conecta Negócio
+</h2>
+
+
+</div>
+
+
+
+
+
+<nav>
+
+
+<a href="index.html">
+Início
+</a>
+
+
+<a href="login.html" class="login">
+Entrar
+</a>
+
+
+</nav>
+
+
+
+</header>
+
+
+
+
+
+
+
+<section class="planos">
+
+
+
+<h2>
+Escolha o melhor plano para você
+</h2>
+
+
+
+
+<div class="planos-container">
+
+
+
+
+
+
+
+
+<!-- PLANO BÁSICO -->
+
+
+<div class="plano">
+
+
+<i class="fa-solid fa-seedling"></i>
+
+
+<h3>
+Básico
+</h3>
+
+
+<h1>
+Grátis
+</h1>
+
+
+
+<ul>
+
+
+<li>
+✔ Criar conta
+</li>
+
+
+<li>
+✔ Perfil profissional
+</li>
+
+
+<li>
+✔ Cadastro básico
+</li>
+
+
+<li>
+✔ Suporte inicial
+</li>
+
+
+</ul>
+
+
+
+<button onclick="escolherPlano('Básico')">
+
+Começar
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- PLANO PROFISSIONAL -->
+
+
+<div class="plano destaque">
+
+
+
+<i class="fa-solid fa-rocket"></i>
+
+
+
+<h3>
+Profissional
+</h3>
+
+
+
+<h1>
+R$39,90
+</h1>
+
+
+
+<ul>
+
+
+<li>
+✔ Produtos ilimitados
+</li>
+
+
+<li>
+✔ Divulgação da loja
+</li>
+
+
+<li>
+✔ Relatórios
+</li>
+
+
+<li>
+✔ Cupons de desconto
+</li>
+
+
+<li>
+✔ Mais visibilidade
+</li>
+
+
+
+</ul>
+
+
+
+<button onclick="escolherPlano('Profissional')">
+
+Assinar
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- PLANO PREMIUM -->
+
+
+<div class="plano">
+
+
+<i class="fa-solid fa-crown"></i>
+
+
+
+<h3>
+Premium
+</h3>
+
+
+
+<h1>
+R$99,90
+</h1>
+
+
+
+<ul>
+
+
+<li>
+✔ Marketplace completo
+</li>
+
+
+<li>
+✔ Gestão de entregadores
+</li>
+
+
+<li>
+✔ Programa de afiliados
+</li>
+
+
+<li>
+✔ Relatórios avançados
+</li>
+
+
+<li>
+✔ Suporte VIP
+</li>
+
+
+</ul>
+
+
+
+<button onclick="escolherPlano('Premium')">
+
+Assinar
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<h2>
+Conecta Negócio
+</h2>
+
+
+<p>
+© 2026 Todos os direitos reservados.
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+
+
+<script>
+
+
+function escolherPlano(plano){
+
+
+
+localStorage.setItem(
+
+"planoEscolhido",
+
+plano
+
+);
+
+
+
+alert(
+
+"Plano " + plano + " selecionado!"
+
+);
+
+
+
+/*
+
+FUTURA INTEGRAÇÃO:
+
+Enviar para sistema de pagamento:
+
+PIX
+
+Cartão
+
+Mercado Pago
+
+Stripe
+
+API própria
+
+
+*/
+
+
+
+}
+
+
+
+</script>
+
+
+
+
+
+
+</body>
+
+
+</html>
